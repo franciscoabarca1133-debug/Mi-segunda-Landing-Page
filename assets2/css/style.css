@@ -1,0 +1,11 @@
+/* Esto asegura que el contenedor de la imagen sea uniforme */
+.card-img-top {
+    height: 250px; /* Altura fija para que todas las cards midan lo mismo */
+    object-fit: cover; /* Evita que las imágenes se deformen */
+    background-color: #f8f9fa; /* Un gris muy claro de fondo por si la imagen es pequeña */
+}
+
+/* Forzar que el cuerpo de la tarjeta siempre sea blanco */
+.card-body {
+    background-color: #ffffff !important;
+}
